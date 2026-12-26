@@ -1,0 +1,71 @@
+{
+  "protocol": "KREC-FORMAL-01",
+  "scopes": [
+    "official",
+    "dino",
+    "oxford",
+    "external"
+  ],
+  "source_arms": [
+    "rctv",
+    "student_t",
+    "gaussian_map",
+    "vmf",
+    "frozen_t",
+    "no_feedback_t",
+    "joint_gaussian",
+    "joint_t"
+  ],
+  "report_arms": [
+    "rctv",
+    "vmf",
+    "joint_t"
+  ],
+  "seeds": [
+    0,
+    17,
+    43,
+    71,
+    101
+  ],
+  "readouts": [
+    "kmeans",
+    "mini",
+    "spectral",
+    "ward"
+  ],
+  "n_init": 1,
+  "iterations": 300,
+  "spectral_neighbors": 15,
+  "mini_batch": 256,
+  "threshold": "strict mutual >1/2",
+  "retain_original_clusters": true,
+  "retain_already_covered": true,
+  "budgets_percent": [
+    1,
+    5,
+    10
+  ],
+  "primary_budget": 5,
+  "primary_endpoint": "all attainable additional targets h=R-initial",
+  "curve": "all h=1..R-initial",
+  "controls": [
+    "assignment_bottleneck",
+    "quota",
+    "singleton",
+    "pairwise",
+    "exact"
+  ],
+  "controls_at": "endpoint",
+  "solver_seconds": [
+    4,
+    20
+  ],
+  "max_pair_rounds": 25,
+  "threads_per_solver": 1,
+  "labels": "evaluation only after partition seal",
+  "feature": "DINOv2 ViT-B/14 frozen CLS 768 center crop 224 L2",
+  "source_pools": "all rows routed to new side by frozen V7 and native RCTV, including old contamination",
+  "extra_predictions": "optional before run, same ordered ids and K",
+  "transfer": "historical, no blind test"
+}

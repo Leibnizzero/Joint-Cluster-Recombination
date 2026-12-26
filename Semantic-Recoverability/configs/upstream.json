@@ -1,0 +1,48 @@
+{
+ "source": "https://github.com/shield-ai/OmniGCD",
+ "commit": "611702191a9b22c70e2431235e86380990f95e16",
+ "files": [
+  {
+   "path": "LICENSE",
+   "bytes": 171,
+   "git_blob": "0b8406c9e99574fba9dbfc9cabe5ed37acf7b0ff",
+   "sha256": "ac74ef7e7c38794023517b6a8bc510b02a44f20617658faf06be1a0fd19ff867"
+  },
+  {
+   "path": "checkpoints/README.md",
+   "bytes": 1385,
+   "git_blob": "d0202799b49615fd5d065bb3a520f6ad2dd8961b",
+   "sha256": "605d5e197ffe348d6a6d49bab3c8dd003a81b86768f6ef057db4829534d39214"
+  },
+  {
+   "path": "checkpoints/omnigcd_gcdformer.pt",
+   "bytes": 20144214,
+   "git_blob": "f4064e089b8f1d6855a1fb470e3cd287c4f9a37c",
+   "sha256": "0f74f82d687f7598440f9a033ef4ee1ad9e7d623d6b08456a19d7ca3ac7918a2"
+  },
+  {
+   "path": "omnigcd/eval/kmeans.py",
+   "bytes": 2144,
+   "git_blob": "21561e092293c2ca1f96e6037f46ea832ef73fb7",
+   "sha256": "1d34f9e5ea7a4a43402c7ccb14258ca00408be376514307b07b3abe7b405c2b1"
+  },
+  {
+   "path": "omnigcd/eval/pipeline.py",
+   "bytes": 4964,
+   "git_blob": "02137ecd095c4b2516e2f08abc8466ad2f70e3c9",
+   "sha256": "38964e3bfbe437ec7e7c82a2d48265bf0e929a16181a573858d02b8fb0276936"
+  },
+  {
+   "path": "omnigcd/models/gcdformer.py",
+   "bytes": 15508,
+   "git_blob": "a87052a117bd382009bf410e76d020cf064c53d1",
+   "sha256": "37cbe65f4c4ac50971c25075e252af12a98ab111b6ad3b635f7073e698fcb70b"
+  },
+  {
+   "path": "scripts/eval_npz.py",
+   "bytes": 3135,
+   "git_blob": "3970596bebc967f4e1e16a77bf74557d4fc26884",
+   "sha256": "9534ab36d223151e39624afa29d099191e82c8c77e280ae23a9327dc0fff9ba9"
+  }
+ ]
+}

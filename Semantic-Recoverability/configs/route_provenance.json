@@ -1,0 +1,110 @@
+{
+  "cifar1": {
+    "dataset": "cifar",
+    "phase": "1st",
+    "n": 16000,
+    "old": 4000,
+    "known": 40,
+    "k": 20,
+    "pool": 11418,
+    "filename": "comparison_1st_predictions.npz",
+    "sha": "e8594192207b0bd1861e57fe481f1bf622957b4b923d933fac5a057e15b4b125",
+    "config_sha": "71e888f2420cfdf94da82c1061e8c9c60c8110617f9cf623c9e61bf3013ad6c0",
+    "report_sha": "835f052142049139ba060ea5d3aac5efceb7b50a573688c2d588a3f1b5e49a9c",
+    "sources": {
+      "train": "735e79b04f092ca3d2e6d07f368c0a7d70d48c48d28865950cc24454cf45129b",
+      "test": "4b67687d9933c4db8f0831104447f15b93774f4f464bd0516f0f0f2ac83b7864"
+    }
+  },
+  "cifar2": {
+    "dataset": "cifar",
+    "phase": "2nd",
+    "n": 18041,
+    "old": 6041,
+    "known": 60,
+    "k": 20,
+    "pool": 11491,
+    "filename": "comparison_2nd_predictions.npz",
+    "sha": "d1aa14825a028d8ec01a38370d06df6f3f1452de426ff173a4cd0d0f1e8433db",
+    "config_sha": "71e888f2420cfdf94da82c1061e8c9c60c8110617f9cf623c9e61bf3013ad6c0",
+    "report_sha": "5d785fd65946f5f56de7b88993f37c39fb9195d2a0e04006950fe5bacbebad9c",
+    "sources": {
+      "train": "735e79b04f092ca3d2e6d07f368c0a7d70d48c48d28865950cc24454cf45129b",
+      "test": "4b67687d9933c4db8f0831104447f15b93774f4f464bd0516f0f0f2ac83b7864"
+    }
+  },
+  "cifar3": {
+    "dataset": "cifar",
+    "phase": "3rd",
+    "n": 20082,
+    "old": 8082,
+    "known": 80,
+    "k": 20,
+    "pool": 11278,
+    "filename": "comparison_3rd_predictions.npz",
+    "sha": "6310c1a29dbd284e9e5475f2ae3fae8698ab88d6e5985ba188670b9a3d13ad0a",
+    "config_sha": "71e888f2420cfdf94da82c1061e8c9c60c8110617f9cf623c9e61bf3013ad6c0",
+    "report_sha": "e0a4b332ed8f5f40412eafb54af6a986eafbc5700cbda0d6176823f45e720d56",
+    "sources": {
+      "train": "735e79b04f092ca3d2e6d07f368c0a7d70d48c48d28865950cc24454cf45129b",
+      "test": "4b67687d9933c4db8f0831104447f15b93774f4f464bd0516f0f0f2ac83b7864"
+    }
+  },
+  "cub1": {
+    "dataset": "cub",
+    "phase": "1st",
+    "n": 4678,
+    "old": 2314,
+    "known": 80,
+    "k": 40,
+    "pool": 2242,
+    "filename": "comparison_1st_predictions.npz",
+    "sha": "7bed65617787a765efc4dd946b82a4ab7fc03c3f73f1260a4e22087e85a0f167",
+    "config_sha": "19cf1251a8baecac8391ed2765899a282c4d84d5f910e5686d7e600ae88e7c11",
+    "report_sha": "75773ff8e059494d90154a5d6ec93af054ab995ef6f30c578c28ee43df954ef2",
+    "sources": {
+      "OpenGCD/data/ssb_splits/cub_osr_splits.pkl": "48bdcaa05603d932037738d3df776ab500945e9b7aeff85f4668305bf71bd1e7",
+      "CUB metadata/images.txt": "e1cfc5ed1f4bd1b838040784b6f75c44f7a25d9b31707a3adab49ec694618c1f",
+      "CUB metadata/image_class_labels.txt": "e9df8c96d897994a245746fe2c98914b9b31f5342bddc6e8b06bdfbf45e49b02",
+      "CUB metadata/train_test_split.txt": "8bbbfcc09b4d3c9c6e3e40c9874bd863eb6658f4f456e472df1b33d3403d2600"
+    }
+  },
+  "cub2": {
+    "dataset": "cub",
+    "phase": "2nd",
+    "n": 5076,
+    "old": 2716,
+    "known": 120,
+    "k": 40,
+    "pool": 2243,
+    "filename": "comparison_2nd_predictions.npz",
+    "sha": "0fba89db8e0b6af56d4a8800e8785c1ccadb62b1f2255458ddc8ea729f1b3965",
+    "config_sha": "19cf1251a8baecac8391ed2765899a282c4d84d5f910e5686d7e600ae88e7c11",
+    "report_sha": "3fb05c42003af995ba2cd6af712fcc56ad06b629faee4bc98c03f46c15846a08",
+    "sources": {
+      "OpenGCD/data/ssb_splits/cub_osr_splits.pkl": "48bdcaa05603d932037738d3df776ab500945e9b7aeff85f4668305bf71bd1e7",
+      "CUB metadata/images.txt": "e1cfc5ed1f4bd1b838040784b6f75c44f7a25d9b31707a3adab49ec694618c1f",
+      "CUB metadata/image_class_labels.txt": "e9df8c96d897994a245746fe2c98914b9b31f5342bddc6e8b06bdfbf45e49b02",
+      "CUB metadata/train_test_split.txt": "8bbbfcc09b4d3c9c6e3e40c9874bd863eb6658f4f456e472df1b33d3403d2600"
+    }
+  },
+  "cub3": {
+    "dataset": "cub",
+    "phase": "3rd",
+    "n": 5471,
+    "old": 3118,
+    "known": 160,
+    "k": 40,
+    "pool": 2235,
+    "filename": "comparison_3rd_predictions.npz",
+    "sha": "2e066811dcb85a3aeebcd7760bdc80426aa4cf5d4ad6e880b73bf0a7af10d932",
+    "config_sha": "19cf1251a8baecac8391ed2765899a282c4d84d5f910e5686d7e600ae88e7c11",
+    "report_sha": "97d6b9026c93547d098bd5d9480b1cc26380774a42cbcb380408a6324e50ac4e",
+    "sources": {
+      "OpenGCD/data/ssb_splits/cub_osr_splits.pkl": "48bdcaa05603d932037738d3df776ab500945e9b7aeff85f4668305bf71bd1e7",
+      "CUB metadata/images.txt": "e1cfc5ed1f4bd1b838040784b6f75c44f7a25d9b31707a3adab49ec694618c1f",
+      "CUB metadata/image_class_labels.txt": "e9df8c96d897994a245746fe2c98914b9b31f5342bddc6e8b06bdfbf45e49b02",
+      "CUB metadata/train_test_split.txt": "8bbbfcc09b4d3c9c6e3e40c9874bd863eb6658f4f456e472df1b33d3403d2600"
+    }
+  }
+}

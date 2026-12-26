@@ -1,0 +1,178 @@
+{
+ "tasks": {
+  "cifar1": {
+   "k": 20,
+   "n": 11418,
+   "ns": 200,
+   "known": 40,
+   "dataset": "cifar",
+   "stage": 1,
+   "id_hash": "9df57c4530ffc3811159fdc844588e23122ee68da70f9a3681dd42164d99ca9d",
+   "feature_hashes": {
+    "x": "07bd50ebb19654119400b42f21c831749c45ee89dda3d9a14e0c2fe0a198d025",
+    "sx": "3dd3e7ce061989f71507cefa7ad6c819f39274582e4c370627a645c1a9841c1c"
+   }
+  },
+  "cifar2": {
+   "k": 20,
+   "n": 11491,
+   "ns": 200,
+   "known": 60,
+   "dataset": "cifar",
+   "stage": 2,
+   "id_hash": "3a8f52b37f6c700f3fa5e9f40db7f2e4e5e323377f8d6cbedf790ee0ce387964",
+   "feature_hashes": {
+    "x": "83299b5de22b20a5c1628ef44cd8b90932f0f9d71929afe9602c327d1ce1edf4",
+    "sx": "3dd3e7ce061989f71507cefa7ad6c819f39274582e4c370627a645c1a9841c1c"
+   }
+  },
+  "cifar3": {
+   "k": 20,
+   "n": 11278,
+   "ns": 200,
+   "known": 80,
+   "dataset": "cifar",
+   "stage": 3,
+   "id_hash": "d02369422479cf33ac0b3ec6b80e6f0d1e1324a77b571771a4155f2a517e3156",
+   "feature_hashes": {
+    "x": "7942201f3ddf476a872c071530e9c5c2aa604d14e1ffabbd5c88e4642526f2ea",
+    "sx": "3dd3e7ce061989f71507cefa7ad6c819f39274582e4c370627a645c1a9841c1c"
+   }
+  },
+  "cub1": {
+   "k": 40,
+   "n": 2242,
+   "ns": 400,
+   "known": 80,
+   "dataset": "cub",
+   "stage": 1,
+   "id_hash": "19bff9d3db8133d7558bd00d7cf592ba2e3464f38a6a53ba98fbad61464b0b19",
+   "feature_hashes": {
+    "x": "7336c0658ff431005f3fc05ce7d9b1d7612b518957818dfc143b1d1879b4d741",
+    "sx": "1d742b53b6686b8cc168a403c518a4a5455b435dff1c1fcf084e14cc647a12ff"
+   }
+  },
+  "cub2": {
+   "k": 40,
+   "n": 2243,
+   "ns": 400,
+   "known": 120,
+   "dataset": "cub",
+   "stage": 2,
+   "id_hash": "3d1bbe72f3ede0b3da9755dd7712ea1b262064c8ee149c91a1f0720588e1a37f",
+   "feature_hashes": {
+    "x": "af0fd4d1446f6247367b93c03eb67063deeb69d88417d6ed1d62cfcd99636a41",
+    "sx": "1d742b53b6686b8cc168a403c518a4a5455b435dff1c1fcf084e14cc647a12ff"
+   }
+  },
+  "cub3": {
+   "k": 40,
+   "n": 2235,
+   "ns": 400,
+   "known": 160,
+   "dataset": "cub",
+   "stage": 3,
+   "id_hash": "e7b34e8b36085ef24b34b907a1920912566dd6fc403996c2580090b89d040e3f",
+   "feature_hashes": {
+    "x": "3ea22de31cf70fff04cd7ac637a7c8dadc3c61c1354bf915288e6e44ce1d3110",
+    "sx": "1d742b53b6686b8cc168a403c518a4a5455b435dff1c1fcf084e14cc647a12ff"
+   }
+  },
+  "air": {
+   "k": 50,
+   "n": 1998,
+   "ns": 250,
+   "known": 50,
+   "dataset": "air",
+   "stage": 0,
+   "id_hash": "3e5410971d6e8b687664e2e137318aee32ae11b10b9e1a6d66722f248d75288e",
+   "feature_hashes": {
+    "x": "a610a58e77bd108be7ce74e822f543af960d5e49d3f9bb78474262d06111db89",
+    "sx": "43bfc9dd42a1248801d7ee8aa6b74db10db6d7deb0b7b1feb4e151472dbf8051"
+   }
+  }
+ },
+ "arms": [
+  "OmniAdapt",
+  "TSNE2"
+ ],
+ "methods": [
+  "P",
+  "KMU",
+  "Joint",
+  "Size",
+  "AllScale",
+  "Radius",
+  "Overlap",
+  "BalanceG",
+  "Move3",
+  "CellLloyd",
+  "CellKMU",
+  "CellWardSplit",
+  "CellMSC",
+  "CellSphere",
+  "ImageLloyd",
+  "ImageSphere",
+  "CountG"
+ ],
+ "banks": [
+  [
+   0,
+   17,
+   43,
+   71,
+   101
+  ],
+  [
+   1000,
+   1017,
+   1043,
+   1071,
+   1101
+  ],
+  [
+   2000,
+   2017,
+   2043,
+   2071,
+   2101
+  ],
+  [
+   3000,
+   3017,
+   3043,
+   3071,
+   3101
+  ],
+  [
+   4000,
+   4017,
+   4043,
+   4071,
+   4101
+  ],
+  [
+   5000,
+   5017,
+   5043,
+   5071,
+   5101
+  ]
+ ],
+ "main": "OmniAdapt",
+ "stages": [
+  "cifar2",
+  "cifar3",
+  "cub2",
+  "cub3"
+ ],
+ "feature_dim": 768,
+ "solver_seconds": 15,
+ "solver_gap": 0,
+ "local_limit": 100,
+ "neighbors": "round_half_up(N/K)",
+ "budget_fraction": "1/20",
+ "air_seconds": 90,
+ "air_threads": 2,
+ "split": "frozen predicted-new pools, no label filtering"
+}

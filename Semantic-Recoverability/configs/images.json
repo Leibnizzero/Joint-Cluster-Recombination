@@ -1,0 +1,25 @@
+{
+  "cifar": {
+    "train": "735e79b04f092ca3d2e6d07f368c0a7d70d48c48d28865950cc24454cf45129b",
+    "test": "4b67687d9933c4db8f0831104447f15b93774f4f464bd0516f0f0f2ac83b7864"
+  },
+  "cub": "e1cfc5ed1f4bd1b838040784b6f75c44f7a25d9b31707a3adab49ec694618c1f",
+  "onnx": {
+    "sha": "829be50ea5caa53ee6721c287e38e0a49d5d5751c2100deb811a3d2a7d317485",
+    "torch": "2.8.0+cpu",
+    "code": "0f624b7d5cda72b172a0f7b18338cedcff88d71050deb16bc8eb4b7d3511c1f3",
+    "weights": "0b8b82f85de91b424aded121c7e1dcc2b7bc6d0adeea651bf73a13307fad8c73"
+  },
+  "dinov2": {
+    "commit": "7764ea0f912e53c92e82eb78a2a1631e92725fc8",
+    "url": "https://github.com/facebookresearch/dinov2/archive/7764ea0f912e53c92e82eb78a2a1631e92725fc8.zip",
+    "sha256": "eebbfa9e4c2c2aa84c6ecd3baef7d4fcbd652431805c460bcf4860c118310497"
+  },
+  "download": {
+    "source": "https://dl.fbaipublicfiles.com/dinov2/dinov2_vitb14/dinov2_vitb14_pretrain.pth",
+    "bytes": 346378731,
+    "multipart_etag": "f1eac11803a0452f9cb34a7a98c4c002-42",
+    "sha256": "0b8b82f85de91b424aded121c7e1dcc2b7bc6d0adeea651bf73a13307fad8c73"
+  },
+  "cub_id_lookup": "0364e92a2540974ae47a8faa8ecc66b2b05100d1a5b2cf1f2af7b94d6099c47e"
+}

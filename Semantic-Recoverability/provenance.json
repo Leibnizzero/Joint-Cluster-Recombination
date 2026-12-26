@@ -1,0 +1,585 @@
+{
+  "alignment": {
+    "source": "KRepeat01/core/KTransfer01/infer.py",
+    "original_sha256": "64d6662834e765943672822de1c8e450db3c0724ba07c902b0e1d156732a385a",
+    "source_start_end_and_release_start": {
+      "table": [
+        29,
+        30,
+        4
+      ],
+      "represented": [
+        32,
+        33,
+        7
+      ],
+      "canon": [
+        35,
+        37,
+        10
+      ],
+      "aligned": [
+        39,
+        42,
+        14
+      ]
+    }
+  },
+  "centers": {
+    "source": "KRepeat01/core/KTransfer01/controls.py",
+    "original_sha256": "75b84ffb780263a28ea59b65d307cf3afcb7bcce6a1e1bb52b8e7a2925169974",
+    "source_start_end_and_release_start": {
+      "fit": [
+        11,
+        13,
+        4
+      ],
+      "stats": [
+        14,
+        15,
+        8
+      ],
+      "warm": [
+        16,
+        17,
+        11
+      ],
+      "relocate": [
+        32,
+        50,
+        14
+      ]
+    }
+  },
+  "exchange": {
+    "source": "KRepeat01/core/KTransfer03/exchange.py",
+    "original_sha256": "0e7d0d910e61ff629cda04fe5652ae3c0a3588ca28567d5c9f0fdd9c1720afc3",
+    "source_start_end_and_release_start": {
+      "overlap": [
+        40,
+        41,
+        4
+      ],
+      "canon": [
+        42,
+        44,
+        7
+      ],
+      "aligned": [
+        45,
+        47,
+        11
+      ],
+      "compress": [
+        48,
+        51,
+        15
+      ],
+      "centers": [
+        52,
+        57,
+        20
+      ],
+      "nearest": [
+        58,
+        61,
+        27
+      ],
+      "split_centers": [
+        62,
+        78,
+        32
+      ],
+      "lloyd": [
+        79,
+        87,
+        50
+      ],
+      "proposal": [
+        93,
+        114,
+        60
+      ]
+    }
+  },
+  "joint": {
+    "source": "KRepeat01/core/KTransfer05/joint.py",
+    "original_sha256": "7d64e112dd6a145d56920ca637f7e284a70e2e6c158ab915c027a7be5c8827f1",
+    "source_start_end_and_release_start": {
+      "radial": [
+        39,
+        40,
+        4
+      ],
+      "parts": [
+        41,
+        50,
+        7
+      ],
+      "ward": [
+        52,
+        64,
+        18
+      ],
+      "library": [
+        65,
+        93,
+        32
+      ],
+      "system": [
+        95,
+        107,
+        62
+      ],
+      "costs": [
+        108,
+        119,
+        76
+      ],
+      "valid": [
+        120,
+        122,
+        89
+      ],
+      "solve": [
+        123,
+        138,
+        93
+      ]
+    }
+  },
+  "prefix": {
+    "source": "KRepeat01/core/KTransfer06/prefix.py",
+    "original_sha256": "b1e9815e5aa8f8cd7c32514178d21db24b69f699431bbf32eb46ff28d83a20bc",
+    "source_start_end_and_release_start": {
+      "ranking": [
+        33,
+        37,
+        4
+      ],
+      "build_rows": [
+        38,
+        74,
+        10
+      ],
+      "objective": [
+        108,
+        121,
+        48
+      ],
+      "output": [
+        122,
+        132,
+        63
+      ]
+    }
+  },
+  "exact": {
+    "source": "KRepeat01/core/KTransfer08/exact.py",
+    "original_sha256": "38a2b790a9d804bf81186fa062932b0ccbdf154b7ba4577209d80054c55f1434",
+    "source_start_end_and_release_start": {
+      "local": [
+        8,
+        44,
+        4
+      ],
+      "scores": [
+        88,
+        103,
+        42
+      ],
+      "guards": [
+        104,
+        112,
+        59
+      ]
+    }
+  },
+  "geometry": {
+    "source": "KRepeat01/core/KTransfer08/geometry.py",
+    "original_sha256": "e2807a629c1ee9104d1893c02700b2e8a8423851987e6dcefdfee5ad15669f89",
+    "source_start_end_and_release_start": {
+      "means": [
+        7,
+        14,
+        4
+      ],
+      "dist": [
+        15,
+        16,
+        13
+      ],
+      "loss": [
+        17,
+        19,
+        16
+      ],
+      "iterate": [
+        20,
+        28,
+        20
+      ],
+      "start": [
+        29,
+        32,
+        30
+      ],
+      "two": [
+        33,
+        38,
+        35
+      ],
+      "move": [
+        39,
+        71,
+        42
+      ],
+      "msc": [
+        72,
+        92,
+        76
+      ],
+      "benchmark": [
+        93,
+        111,
+        98
+      ]
+    }
+  },
+  "recombine": {
+    "source": "KRepeat01/frozen.py",
+    "original_sha256": "1e33f193aac4fc620c2e4b8e98ffebebaefa28a7317ab14f07cff1ca369f955e",
+    "source_start_end_and_release_start": {
+      "run": [
+        76,
+        126,
+        4
+      ]
+    }
+  },
+  "upstream": {
+    "source": "KRepeat01/frozen.py",
+    "original_sha256": "1e33f193aac4fc620c2e4b8e98ffebebaefa28a7317ab14f07cff1ca369f955e",
+    "source_start_end_and_release_start": {
+      "initialize": [
+        15,
+        29,
+        4
+      ],
+      "pair": [
+        31,
+        58,
+        20
+      ]
+    }
+  },
+  "classical": {
+    "source": "KRecovery_v1/cluster.py",
+    "original_sha256": "744a91101faed91869fdf80041b95f61319ce0bfb0761a9034fe8ea182a69a61",
+    "source_start_end_and_release_start": {
+      "canonical": [
+        18,
+        20,
+        4
+      ],
+      "get_methods": [
+        21,
+        26,
+        8
+      ]
+    }
+  },
+  "metrics": {
+    "source": "KRepeat01/metrics.py",
+    "original_sha256": "fbb1936b7bdd626f4702d7b3126fc5aace2f75438e3bcd310fc3b28c58ff75fe",
+    "source_start_end_and_release_start": {
+      "counts": [
+        7,
+        8,
+        4
+      ],
+      "match": [
+        10,
+        13,
+        7
+      ],
+      "C2": [
+        15,
+        15,
+        12
+      ],
+      "errors": [
+        17,
+        19,
+        14
+      ],
+      "calc": [
+        20,
+        34,
+        18
+      ]
+    }
+  },
+  "pixels": {
+    "source": "KRecovery_v1/visual.py",
+    "original_sha256": "2d7813137e2db43dccea085d7a7b26ba2238038a7cbf590c4f589175c47447e4",
+    "source_start_end_and_release_start": {
+      "preprocess": [
+        8,
+        14,
+        4
+      ]
+    }
+  },
+  "examples": {
+    "source": "KRecovery_v1/order_theorem.py",
+    "original_sha256": "8964c11d2099c113394df84d20f3738ca6bc8d34af8e055bd29311cf2590a084",
+    "source_start_end_and_release_start": {
+      "example": [
+        6,
+        15,
+        4
+      ]
+    }
+  },
+  "theory:compatible": {
+    "source": "KRecovery_supp01/kit_check/recover.py",
+    "lines": [
+      6,
+      9
+    ],
+    "sha256": "bcc836d9836a59eb37671f8557f5ac4e15c140a12634c7de5de17ea1b81a8dac"
+  },
+  "theory:represented": {
+    "source": "KRecovery_supp01/kit_check/protection.py",
+    "lines": [
+      10,
+      11
+    ],
+    "sha256": "0039151e5465111b174330dc11c620a30f6dfee660f824a51541b675309d0444"
+  },
+  "theory:check": {
+    "source": "KRecovery_supp01/kit_check/protection.py",
+    "lines": [
+      12,
+      24
+    ],
+    "sha256": "0039151e5465111b174330dc11c620a30f6dfee660f824a51541b675309d0444"
+  },
+  "theory:replay": {
+    "source": "KRecovery_supp01/kit_check/protection.py",
+    "lines": [
+      25,
+      33
+    ],
+    "sha256": "0039151e5465111b174330dc11c620a30f6dfee660f824a51541b675309d0444"
+  },
+  "theory:solve": {
+    "source": "KRecovery_supp01/kit_check/protection.py",
+    "lines": [
+      35,
+      127
+    ],
+    "sha256": "0039151e5465111b174330dc11c620a30f6dfee660f824a51541b675309d0444"
+  },
+  "theory:restore": {
+    "source": "KRecovery_supp01/kit_check/bounds.py",
+    "lines": [
+      100,
+      132
+    ],
+    "sha256": "d4cd32358c5eca953468876b1517b2ed3656bfdedf49bcfcad87420e43192b94"
+  },
+  "theory:edge": {
+    "source": "KRecovery_supp01/kit_check/budget.py",
+    "lines": [
+      7,
+      97
+    ],
+    "sha256": "becfb1ccc5cb963a459130e5ad2cde585e75fd1b5f1766e03bf2d8e2e4032803"
+  },
+  "KRecovery_supp01/kit_check/recover:hits": {
+    "source": "KRecovery_supp01/kit_check/recover.py",
+    "lines": [
+      18,
+      19
+    ],
+    "sha256": "bcc836d9836a59eb37671f8557f5ac4e15c140a12634c7de5de17ea1b81a8dac"
+  },
+  "KRecovery_supp01/kit_check/recover:verify_flow": {
+    "source": "KRecovery_supp01/kit_check/recover.py",
+    "lines": [
+      21,
+      24
+    ],
+    "sha256": "bcc836d9836a59eb37671f8557f5ac4e15c140a12634c7de5de17ea1b81a8dac"
+  },
+  "KRecovery_supp01/kit_check/recover:construct": {
+    "source": "KRecovery_supp01/kit_check/recover.py",
+    "lines": [
+      26,
+      56
+    ],
+    "sha256": "bcc836d9836a59eb37671f8557f5ac4e15c140a12634c7de5de17ea1b81a8dac"
+  },
+  "KRecovery_supp01/kit_check/recover:check_witness": {
+    "source": "KRecovery_supp01/kit_check/recover.py",
+    "lines": [
+      151,
+      158
+    ],
+    "sha256": "bcc836d9836a59eb37671f8557f5ac4e15c140a12634c7de5de17ea1b81a8dac"
+  },
+  "KRecovery_supp01/kit_check/extra_budget:interval": {
+    "source": "KRecovery_supp01/kit_check/extra_budget.py",
+    "lines": [
+      3,
+      6
+    ],
+    "sha256": "82db95408dae1f222d05c9b7c7cf36829dfcb1df90e4131034036606b93f6301"
+  },
+  "KRecovery_supp01/kit_check/primary:limits": {
+    "source": "KRecovery_supp01/kit_check/primary.py",
+    "lines": [
+      3,
+      14
+    ],
+    "sha256": "774d065e42e44247ff0ba87dba6b19fc9896dea41f464fc52d3930610c4df597"
+  },
+  "KRecovery_supp01/kit_check/air_relax:band": {
+    "source": "KRecovery_supp01/kit_check/air_relax.py",
+    "lines": [
+      20,
+      25
+    ],
+    "sha256": "733d0794217d8ac8c9c8030e6301cfc5dec6d8c7476605d553520467f911d218"
+  },
+  "KRecovery_supp01/kit_check/decision:current": {
+    "source": "KRecovery_supp01/kit_check/decision.py",
+    "lines": [
+      44,
+      66
+    ],
+    "sha256": "ea7f74cc520b7ef89adb9ae9666a69cb005c9e81cba8a28f59450f7047c2f5af"
+  },
+  "KRecovery_supp01/kit_check/publish:cheapest": {
+    "source": "KRecovery_supp01/kit_check/publish.py",
+    "lines": [
+      54,
+      59
+    ],
+    "sha256": "31f3973c314bf057f7d17a1207388efb43cb58e226f4f091127ce1c7f0e1cfe7"
+  },
+  "KRecovery_supp01/kit_check/separate:route": {
+    "source": "KRecovery_supp01/kit_check/separate.py",
+    "lines": [
+      3,
+      111
+    ],
+    "sha256": "ff82eedbbdfdb3a00549296f0bf217f5e9d3814e3e735cf7338138ee6b788d7a"
+  },
+  "KRecovery_supp01/kit_check/remaining:compute": {
+    "source": "KRecovery_supp01/kit_check/remaining.py",
+    "lines": [
+      28,
+      81
+    ],
+    "sha256": "27310cf19bbf085b10126cd92c8b0d63a7fcb0c00ddc43f7f0a421b23afc574e"
+  },
+  "KTransfer08/audit:minswap": {
+    "source": "KTransfer08/audit.py",
+    "lines": [
+      5,
+      19
+    ],
+    "sha256": "fb00033edf02d3bfe0b01a8d3dd4c0d4e89fcc04b14f9871b3cb48f03ac88ba4"
+  },
+  "KTransfer09/bridge:case": {
+    "source": "KTransfer09/bridge.py",
+    "lines": [
+      6,
+      29
+    ],
+    "sha256": "eca04c3f939d4a49684d7305c8aaf0df1474f73d022a0947bb9ec9bcf3eb4720"
+  },
+  "KRecovery_v1/adversarial:singleton": {
+    "source": "KRecovery_v1/adversarial.py",
+    "lines": [
+      6,
+      58
+    ],
+    "sha256": "6c0030aab292595c1ca31e5201102eb3ec0e760ed052ab47e3448104432402ae"
+  },
+  "KRecovery_v1/pairwise:two": {
+    "source": "KRecovery_v1/pairwise.py",
+    "lines": [
+      6,
+      69
+    ],
+    "sha256": "5dcf5152fb7426ac54f727e52770449698ea97189c17ab6ad9524b0b6998aa03"
+  },
+  "KRecovery_v1/cross:independent": {
+    "source": "KRecovery_v1/cross.py",
+    "lines": [
+      6,
+      58
+    ],
+    "sha256": "f544e4cfe28126f5d77cbe332963fcbf7fa2ed060eb3663ad314a2fc40ff55bd"
+  },
+  "KRecovery_v1/frontier:stronger": {
+    "source": "KRecovery_v1/frontier.py",
+    "lines": [
+      5,
+      26
+    ],
+    "sha256": "a52c9b30d76592440e5de048869a80c86d92db8f79671e9c5bd2a0706398c4e0"
+  },
+  "KRecovery_v1/frontier:curve": {
+    "source": "KRecovery_v1/frontier.py",
+    "lines": [
+      28,
+      127
+    ],
+    "sha256": "a52c9b30d76592440e5de048869a80c86d92db8f79671e9c5bd2a0706398c4e0"
+  },
+  "KRecovery_v1/solver:counts": {
+    "source": "KRecovery_v1/solver.py",
+    "lines": [
+      10,
+      14
+    ],
+    "sha256": "dded9b619413bea80890e299497dab350c999f6f5b352618dd7e523497794a76"
+  },
+  "KRecovery_v1/solver:extra_controls": {
+    "source": "KRecovery_v1/solver.py",
+    "lines": [
+      15,
+      55
+    ],
+    "sha256": "dded9b619413bea80890e299497dab350c999f6f5b352618dd7e523497794a76"
+  },
+  "KRecovery_v1/solver:cp": {
+    "source": "KRecovery_v1/solver.py",
+    "lines": [
+      56,
+      60
+    ],
+    "sha256": "dded9b619413bea80890e299497dab350c999f6f5b352618dd7e523497794a76"
+  },
+  "KRecovery_v1/solver:one": {
+    "source": "KRecovery_v1/solver.py",
+    "lines": [
+      61,
+      91
+    ],
+    "sha256": "dded9b619413bea80890e299497dab350c999f6f5b352618dd7e523497794a76"
+  },
+  "KRecovery_v1/solver:profile": {
+    "source": "KRecovery_v1/solver.py",
+    "lines": [
+      92,
+      142
+    ],
+    "sha256": "dded9b619413bea80890e299497dab350c999f6f5b352618dd7e523497794a76"
+  }
+}
