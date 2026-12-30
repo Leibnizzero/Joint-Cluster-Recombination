@@ -1,0 +1,7 @@
+﻿Branch,Scale,Successors,Retained,All losses,All gains,Identical
+Omni,Fixed,15 / 61,2 / 11,79,37,30 / 50
+Omni,Own size,51 / 61,10 / 11,65,35,47 / 50
+Omni,All active,51 / 61,11 / 11,64,35,—
+2D,Fixed,17 / 75,3 / 8,71,80,24 / 50
+2D,Own size,64 / 75,8 / 8,73,67,41 / 50
+2D,All active,64 / 75,8 / 8,74,67,—

@@ -1,0 +1,5 @@
+﻿Dataset,Branch,Registered,Unregistered,Continuity,Both kept,Both kept + gain
+CIFAR-100,Omni,8/910,1/1,43,36,5
+CUB,Omni,32/1594,32/46,5,5,0
+CIFAR-100,2D,3/916,0/5,47,44,6
+CUB,2D,56/1583,18/30,3,2,0

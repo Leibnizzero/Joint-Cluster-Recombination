@@ -1,0 +1,8 @@
+﻿Method,CIFAR-100 ACC,CUB ACC
+K-Means++,80.013%,79.141%
+Spectral clustering,83.658%,83.978%
+2D clustering + KMU,86.378%,85.404%
+2D clustering + JCR,88.956%,90.466%
+"OmniGCD, single partition",83.667%,78.023%
+OmniGCD + KMU,87.272%,87.495%
+OmniGCD + JCR,90.572%,89.788%

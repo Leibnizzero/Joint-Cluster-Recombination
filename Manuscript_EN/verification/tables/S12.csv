@@ -1,0 +1,10 @@
+﻿Freq.,Method,Caltech-101,Caltech-101,Caltech-101,Flowers-102,Flowers-102,Flowers-102
+Freq.,Method,ARI,NMI,Gain/loss,ARI,NMI,Gain/loss
+Nat.,KMU,0.5822,0.8686,—,0.8583,0.9605,—
+Nat.,Fixed scale,0.5928,0.8734,22 / 20,0.8462,0.9560,4 / 10
+Nat.,Own size,0.5974,0.8747,12 / 5,0.8546,0.9596,5 / 1
+Nat.,All active,0.5973,0.8746,12 / 5,0.8546,0.9596,5 / 1
+Sub.,KMU,0.5450,0.8312,—,0.5926,0.8588,—
+Sub.,Fixed scale,0.5214,0.8208,14 / 27,0.6046,0.8665,21 / 30
+Sub.,Own size,0.5326,0.8270,13 / 8,0.6116,0.8694,25 / 5
+Sub.,All active,0.5320,0.8266,13 / 8,0.6110,0.8692,24 / 2

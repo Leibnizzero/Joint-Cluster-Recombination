@@ -1,0 +1,9 @@
+﻿Variant,CIFAR-100,CIFAR-100,CIFAR-100,CIFAR-100,CUB-200-2011,CUB-200-2011,CUB-200-2011,CUB-200-2011
+Variant,Variant only,JCR only,Both,Gains,Variant only,JCR only,Both,Gains
+No successor rule,19,1,8,36 / 16,58,13,51,50 / 35
+Overlap only,6,1,8,29 / 16,21,10,54,40 / 35
+Balance,4,2,7,4 / 16,5,34,30,68 / 35
+Binary support,4,9,0,14 / 16,35,41,23,26 / 35
+3-cluster search,0,2,7,12 / 16,2,16,48,30 / 35
+Fixed scale,0,0,9,16 / 16,20,5,59,37 / 35
+Own size,0,0,9,16 / 16,1,0,64,35 / 35

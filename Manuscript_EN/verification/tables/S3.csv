@@ -1,0 +1,33 @@
+﻿Branch,Dataset,Variant,ACC up / tie / down,Both down,Both up,Same novel,Same pool
+Omni,CIFAR-100,KMU start,11 / 0 / 39,6,24,0,0
+Omni,CIFAR-100,No successor rule,5 / 24 / 21,6,16,24,24
+Omni,CIFAR-100,Overlap only,7 / 26 / 17,8,8,26,26
+Omni,CIFAR-100,Balance,18 / 1 / 31,11,24,0,0
+Omni,CIFAR-100,Binary support,13 / 0 / 37,5,25,0,0
+Omni,CIFAR-100,3-cluster search,6 / 43 / 1,6,0,43,43
+Omni,CIFAR-100,Fixed scale,0 / 50 / 0,0,0,50,50
+Omni,CIFAR-100,Own size,0 / 50 / 0,0,0,50,50
+Omni,CUB,KMU start,20 / 11 / 19,11,2,8,0
+Omni,CUB,No successor rule,20 / 17 / 13,0,12,16,7
+Omni,CUB,Overlap only,6 / 30 / 14,1,10,27,12
+Omni,CUB,Balance,11 / 7 / 32,4,6,5,0
+Omni,CUB,Binary support,9 / 9 / 32,3,14,5,0
+Omni,CUB,3-cluster search,7 / 27 / 16,2,6,24,16
+Omni,CUB,Fixed scale,12 / 32 / 6,2,4,30,18
+Omni,CUB,Own size,0 / 49 / 1,0,1,47,32
+2D,CIFAR-100,KMU start,16 / 0 / 34,8,18,0,0
+2D,CIFAR-100,No successor rule,8 / 20 / 22,3,17,20,20
+2D,CIFAR-100,Overlap only,9 / 21 / 20,4,10,21,21
+2D,CIFAR-100,Balance,18 / 3 / 29,10,27,0,0
+2D,CIFAR-100,Binary support,21 / 1 / 28,12,15,0,0
+2D,CIFAR-100,3-cluster search,6 / 35 / 9,7,7,35,33
+2D,CIFAR-100,Fixed scale,0 / 50 / 0,0,0,50,50
+2D,CIFAR-100,Own size,0 / 50 / 0,0,0,50,50
+2D,CUB,KMU start,30 / 3 / 17,16,1,3,0
+2D,CUB,No successor rule,22 / 12 / 16,1,8,11,6
+2D,CUB,Overlap only,15 / 24 / 11,8,4,24,8
+2D,CUB,Balance,19 / 11 / 20,9,1,8,0
+2D,CUB,Binary support,19 / 5 / 26,13,4,2,0
+2D,CUB,3-cluster search,6 / 37 / 7,2,2,36,32
+2D,CUB,Fixed scale,7 / 30 / 13,2,14,24,14
+2D,CUB,Own size,3 / 41 / 6,2,2,41,27

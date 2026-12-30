@@ -1,0 +1,10 @@
+﻿Freq.,Method,Caltech-101,Caltech-101,Caltech-101,Caltech-101,Flowers-102,Flowers-102,Flowers-102,Flowers-102
+Freq.,Method,ACC,Retained,Rare,New,ACC,Retained,Rare,New
+Nat.,KMU,66.261,16/16,24/95,—,86.378,9/9,10/20,—
+Nat.,Fixed scale,67.363,1/16,10/95,6,84.924,0/9,0/20,0
+Nat.,Own size,68.236,16/16,21/95,2,85.933,9/9,9/20,0
+Nat.,All active,68.236,16/16,21/95,2,85.933,9/9,9/20,0
+Sub.,KMU,59.257,21/21,19/400,—,62.632,28/28,28/405,—
+Sub.,Fixed scale,57.320,4/21,7/400,4,62.549,3/28,11/405,8
+Sub.,Own size,58.357,21/21,20/400,3,63.644,25/28,37/405,12
+Sub.,All active,58.364,21/21,20/400,3,63.721,28/28,38/405,10

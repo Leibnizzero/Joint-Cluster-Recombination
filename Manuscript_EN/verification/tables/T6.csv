@@ -1,0 +1,5 @@
+﻿Test,Recovery cost (394 targets),Recovery cost (394 targets),Recovery cost (394 targets),Budget boundary (10 targets),Budget boundary (10 targets),Budget boundary (10 targets)
+Test,Under,Equal,Open,Both,Full only,Open
+Singletons + pairs,264,39,91,2,7,1
+Pairs + all classes,229,61,104,5,4,1
+Pairs + positive demand,204,67,123,5,4,1
